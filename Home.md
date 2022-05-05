@@ -11,13 +11,6 @@ Group 2
 ## COURSE
 CS651 | Web systems
 
-## TABLE OF CONTENTS
-* Description
-* Demonstration of Application working
-* GAE issues and GAE Datastore
-* Code
-
-
 
 
 
